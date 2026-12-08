@@ -1,0 +1,24 @@
+# Atstumas nuo gulago spawn, kuriame iskasti blokai taip pat iskaiciuojami.
+spawn-radius: 12
+
+outfit-image: outfit.png
+mineskin:
+  api-key: ''
+  endpoint: https://api.mineskin.org/generate/upload
+saved-skins: {}
+saved-models: {}
+active-skins: {}
+active-models: {}
+gulagas:
+  max-zone-blocks: 32768
+  prisoners: {}
+  zones: {}
+
+# Jei koordinaciu nenurodyta, paleistas zaidejas keliamas i pasaulio spawn.
+# Nustatykite x, y, z, jei pasaulio spawn yra paciame gulage.
+release:
+  world: ''
+
+messages:
+  progress-title: '&5✦ &fGulagas'
+  released: '&7Atlikai visas gulago užduotis. &fEsi laisvas&7!'

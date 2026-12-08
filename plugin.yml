@@ -1,0 +1,40 @@
+name: SkinOutfitSwapper
+version: 1.0.0
+main: lt.gulagas.tasks.GulagTasksPlugin
+api-version: '1.21'
+description: Skino apranga, gulago bausmės ir kasimo zonų valdymas.
+commands:
+  skinoutfit:
+    description: Pritaiko aprangą arba grąžina originalų skiną.
+    usage: /skinoutfit [apply|reset]
+    permission: skinoutfit.use
+    permission-message: '§5✦ §dGulagas §8» §7Neturi leidimo naudoti šios komandos.'
+  gulags:
+    description: Skiria gulago bausmę su viešai paskelbiama priežastimi.
+    usage: /gulags <žaidėjas> <priežastis>
+    permission: gulagas.admin
+    permission-message: '§5✦ §dGulagas §8» §7Neturi leidimo naudoti šios komandos.'
+  gulagas:
+    description: Skiria gulago bausmes ir tvarko darbo zonas.
+    usage: /gulags <žaidėjas> <priežastis> | /gulagas spawn | /gulagas nuimti <žaidėjas> | /gulagas remove <žaidėjas> | /gulagas zona [sukurti <pavadinimas>|blokai <zona>|istrinti <zona>]
+    permission: gulagas.admin
+    permission-message: '§5✦ §dGulagas §8» §7Neturi leidimo naudoti šios komandos.'
+  gulagtasks:
+    description: Gulago zonų ir jų blokų valdymas.
+    usage: /gulagtasks zona [sukurti <pavadinimas>|blokai <zona>|istrinti <zona>]
+    permission: gulagtasks.admin
+    permission-message: '§5✦ §dGulagas §8» §7Neturi leidimo naudoti šios komandos.'
+  gulagblocks:
+    description: Gulago zonos blokų pasirinkimo langas.
+    usage: /gulagblocks <zona>
+    permission: gulagtasks.admin
+    permission-message: '§5✦ §dGulagas §8» §7Neturi leidimo naudoti šios komandos.'
+permissions:
+  skinoutfit.use:
+    default: true
+  gulagas.admin:
+    default: op
+    children:
+      gulagtasks.admin: true
+  gulagtasks.admin:
+    default: op
